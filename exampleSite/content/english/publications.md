@@ -20,7 +20,7 @@ publications:
         pages: "xxx"
         yearpub: "2026"
         DOIbutton:
-          DOIlink: https://doi.org/10.1080/19490976.2025.2599565
+          DOIlink: https://doi.org/10.1038/s41467-026-69405-0
           DOI: 10.1038/s41467-026-69405-0
           enable: true
         coverbutton: ''
