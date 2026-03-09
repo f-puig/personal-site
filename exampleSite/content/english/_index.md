@@ -104,16 +104,13 @@ funfacts:
   funfact_item:
   - icon: fas fa-newspaper
     name: Articles published
-    count: "18"
+    count: "25"
   - icon: fas fa-bullhorn
     name: Given talks
-    count: "5"
-  - icon: fas fa-people-carry
-    name: Collaborations
-    count: "4"
+    count: "8"
   - icon: fas fa-keyboard
     name: Programming languages
-    count: "3"
+    count: "4"
   testimonial_slider: []
 
 ---
