@@ -10,6 +10,8 @@ link = "plugins/font-awesome/fontawesome.min.css"
 link = "plugins/font-awesome/brands.css"
 [[params.plugins.css]]
 link = "plugins/font-awesome/solid.css"
+[[params.plugins.css]]
+link = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
 [[params.plugins.js]]
 link = "https://badge.dimensions.ai/badge.js"
 [[params.plugins.js]]
