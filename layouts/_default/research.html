@@ -1,0 +1,45 @@
+{{ define "main" }}
+
+{{ partial "page-title.html" . }}
+
+<!-- research -->
+{{ with .Params.research }}
+{{ if .enable }}
+<section class="research section bg-gray">
+  <div class="container">
+    <div class="row bottom-pos">
+      <div class="col-md-4 col-md-offset-1">
+        <div class="block-center">
+          <a href="#research-line-1"><img class="square-img" src={{ .image2a | relURL }} /></a>
+        </div>
+      </div>
+      <div class="col-md-4 col-md-offset-2">
+        <div class="block-center">
+          <a href="#research-line-2"><img class="square-img" src={{ .image2b | relURL }} /></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="block">
+          {{ $.Content }}
+        </div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-12">
+        <div class="block">
+          {{ with .publications }}<p class="publications-note">{{ . | markdownify }}</p>{{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ end }}
+{{ end }}
+<!-- /research-->
+
+{{ end }}

@@ -1,0 +1,63 @@
+// Color Variables
+$color-primary: #655e7a;
+$color-secondary: #0AA8A7;
+$text-color: #666666;
+$text-dark: #333333;
+$text-light: #7b7b7b;
+$body-bg: #fff;
+$border-color: #ACB9C4;
+$black: #000;
+$white: #fff;
+$light: #f5f5f5;
+
+// Font Variables
+$font-size: 15px;
+$font-scale: 1.25;
+$font-primary: 'Roboto', sans-serif;
+$font-secondary: 'Volkhov', serif;
+$font-icon: 'Font Awesome 5 Free';
+
+$h1: 40px;
+$h1-md: 34px;
+$h2: 28px;
+$h2-md: 26px;
+$h2-sm: 22px;
+$h3: 20px;
+$h4: 18px;
+
+@import 'mixins';
+@import 'media-query';
+@import 'typography';
+@import 'common';
+@import 'main';
+@import 'templates/header';
+@import 'templates/navigation';
+@import 'templates/slider';
+@import 'templates/call-to-action';
+@import 'templates/service';
+@import 'templates/feature';
+@import 'templates/portfolio';
+@import 'templates/testimonial';
+@import 'templates/contact';
+@import 'templates/pricing';
+@import 'templates/products';
+@import 'templates/single-product';
+@import 'templates/clients';
+@import 'templates/thedata';
+@import 'templates/about';
+@import 'templates/instagram';
+@import 'templates/user-dashboard';
+@import 'templates/single-post';
+@import 'templates/backgrounds';
+@import 'templates/blog-sidebar';
+@import 'templates/blog';
+@import 'templates/coming-soon';
+@import 'templates/shopping';
+@import 'templates/404';
+@import 'templates/message-sent';
+@import 'templates/footer';
+@import 'templates/publications';
+@import 'templates/outreach';
+@import 'templates/conferences';
+@import 'templates/research';
+@import 'custom';

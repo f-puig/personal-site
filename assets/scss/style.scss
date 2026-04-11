@@ -1,0 +1,95 @@
+// Color Variables (hardcoded - theme colors can be customized in exampleSite/config/_default/params.toml)
+$color-primary: #655e7a;
+$color-secondary: #0AA8A7;
+$text-color: #666666;
+$text-dark: #333333;
+$text-light: #7b7b7b;
+$body-bg: #fff;
+$border-color: #ACB9C4;
+$black: #000;
+$white: #fff;
+$light: #f5f5f5;
+
+// Font Variables (hardcoded - fonts can be customized in exampleSite/config/_default/params.toml)
+$font-size: 15px;
+$font-scale: 1.25;
+$font-primary: 'Roboto', sans-serif;
+$font-secondary: 'Volkhov', serif;
+$font-icon: 'Font Awesome 5 Free';
+
+$h1: 40px;
+$h1-md: 34px;
+$h2: 28px;
+$h2-md: 26px;
+$h2-sm: 22px;
+$h3: 20px;
+$h4: 18px;
+
+@import 'mixins.scss';
+
+@import 'media-query.scss';
+
+@import 'typography.scss';
+
+@import 'common.scss';
+
+@import 'main.scss';
+
+@import 'templates/_header.scss';
+
+@import 'templates/_navigation.scss';
+
+@import 'templates/_slider.scss';
+
+
+@import 'templates/_feature.scss';
+
+@import 'templates/_portfolio.scss';
+
+@import 'templates/_testimonial.scss';
+
+@import 'templates/_contact.scss';
+
+@import 'templates/_pricing.scss';
+
+@import 'templates/_products.scss';
+
+@import 'templates/_single-product.scss';
+
+@import 'templates/_clients.scss';
+
+@import 'templates/_thedata.scss';
+
+@import 'templates/_about.scss';
+
+@import 'templates/_instagram.scss';
+
+@import 'templates/_user-dashboard.scss';
+
+@import 'templates/_single-post.scss';
+
+@import 'templates/_backgrounds.scss';
+
+@import 'templates/_blog-sidebar.scss';
+
+@import 'templates/_blog.scss';
+
+@import 'templates/_coming-soon.scss';
+
+@import 'templates/_shopping.scss';
+
+@import 'templates/_404.scss';
+
+@import 'templates/_message-sent.scss';
+
+@import 'templates/_footer.scss';
+
+@import 'templates/_publications.scss';
+
+@import 'templates/_outreach.scss';
+
+@import 'templates/_conferences.scss';
+
+@import 'templates/_research.scss';
+
+@import 'custom.scss';
