@@ -123,8 +123,8 @@ button = "I Accept"
 
 ######################## sidebar widgets #########################
 [widgets]
-sidebar = ["recent_posts", "taxonomy_category", "taxonomy_tags"]
-# available widget : categories,tags,recent-post
+sidebar = ["recent_posts", "taxonomy_tags"]
+# available widget : tags,recent-post
 
 ############################# social site ########################
 [[social]]

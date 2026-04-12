@@ -2313,46 +2313,6 @@ header .navbar-default .navbar-nav li a:hover {
     padding-top: 20px;
   }
 }
-.widget.widget-category ul li {
-  padding-top: 10px;
-  padding-bottom: 10px;
-}
-.widget.widget-category ul li a {
-  color: rgb(128.265, 128.265, 128.265);
-  padding: 10px;
-  padding-left: 20px;
-  padding-right: 20px;
-  -webkit-transition: padding 0.3s ease, border 0.3s ease;
-  -moz-transition: padding 0.3s ease, border 0.3s ease;
-  -ms-transition: padding 0.3s ease, border 0.3s ease;
-  -o-transition: padding 0.3s ease, border 0.3s ease;
-  transition: padding 0.3s ease, border 0.3s ease;
-}
-.widget.widget-category ul li a:before {
-  padding-right: 10px;
-}
-.widget.widget-category ul li a:hover {
-  color: #655e7a;
-  padding-left: 25px;
-}
-.widget.widget-category ul li a:active {
-  padding-left: 24px;
-  border: 1px solid #655e7a;
-  border-radius: 30px;
-  -webkit-transition: padding 0s ease-in-out;
-  -moz-transition: padding 0s ease-in-out;
-  -ms-transition: padding 0s ease-in-out;
-  -o-transition: padding 0s ease-in-out;
-  transition: padding 0s ease-in-out;
-}
-.widget.widget-category ul li a.current {
-  color: #fff;
-  background: #655e7a;
-  border: 1px solid #655e7a;
-  border-radius: 30px;
-  pointer-events: none;
-  cursor: default;
-}
 .widget.widget-tag ul li {
   margin-bottom: 10px;
   display: inline-block;

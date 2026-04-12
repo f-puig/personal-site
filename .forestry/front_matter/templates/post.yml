@@ -23,9 +23,6 @@ fields:
   label: description
   description: this is meta description
 - type: list
-  name: categories
-  label: categories
-- type: list
   name: tags
   label: tags
 - type: text
