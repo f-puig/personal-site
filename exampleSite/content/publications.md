@@ -16,8 +16,8 @@ publications:
         FPC: Francesc Puig-Castellví
         postFPC: "Romina Pacheco Tapia, Inés Castro-Dionicio, Hugo Roume, Nicolas Pons, Emmanuelle Le Chatelier, Benoit Quinquis, Nathalie Galleron, Magali Berland, Michael T. Olanipekun, Manyi Jia, Angelos Manolias, Bridget Holmes, Solia Adriouch, Matthias Blüher, Luis Pedro Coelho, Kévin Da Silva, Pilar Galan, Boyang Ji, Ana Luisa Neves, Christine Rouault, Joe-Elie Salem, Valentina Tremaroli, Tue H. Hansen, Nadja B. Søndertoft, Christian Lewinter, Helle K. Pedersen, The MetaCardis Consortium, Peter D. Mark, Jens P. Goetze, Lars Køber, Henrik Vestergaard, Torben Hansen, Jean-Daniel Zucker, Taka-Aki Sato, Serge Hercberg, Fredrik Bäckhed, Ivica Letunic, Jean-Michel Oppert, Jens Nielsen, Jeroen Raes, Ioanna Tzoulaki, Abbas Dehghan, Verena Zuber, Emmanuelle Bouzigon, Mark Lathrop, Parminder Raina, Philippe Froguel, Fumihiko Matsuda, Florence Demenais, Dominique Gauguier, Michael Stumvoll, Peer Bork, Oluf Pedersen, S. Dusko Ehrlich, Karine Clément, Marc-Emmanuel Dumas"
         journal: Nature Communications
-        volume: 'xx'
-        pages: "xxx"
+        volume: '17'
+        pages: "3477"
         yearpub: "2026"
         DOIbutton:
           DOIlink: https://doi.org/10.1038/s41467-026-69405-0
