@@ -9,6 +9,21 @@ publications:
     years:
     - yearname: "2026"
       articlemetadata:
+      - articlenum: "25"
+        Hot: false
+        titlepub: "Objective Evaluation of Untargeted Metabolomic Methods Based on Data-Dependent Acquisition and Public Spectral Databases"
+        preFPC: "Romina Pacheco-Tapia, Inés Castro-Dionicio, Mickaël Chevalier, Coralie Berthier, Jean-Michel Lecerf, Amélie Bonnefond, Philippe Froguel,"
+        FPC: Francesc Puig-Castellví
+        postFPC: "Marc-Emmanuel Dumas"
+        journal: Analytical Chemistry
+        volume: ''
+        pages: ""
+        yearpub: "2026"
+        DOIbutton:
+          DOIlink:  https://doi.org/10.1021/acs.analchem.6c03292
+          DOI:  10.1021/acs.analchem.6c03292
+          enable: true
+        coverbutton: ''
       - articlenum: "24"
         Hot: false
         titlepub: "A gut microbiome-kidney-heart axis predictive of future cardiovascular diseases"
